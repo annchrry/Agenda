@@ -16,15 +16,15 @@ public class Menu {
         int opcion = 0;
 
         do {
-            System.out.println("\n--- 📞 AGENDA DE CONTACTOS ---");
-            System.out.println("1. ➕ Añadir contacto");
-            System.out.println("2. 🔍 Verificar si existe contacto");
-            System.out.println("3. 📋 Listar contactos");
-            System.out.println("4. 🔎 Buscar contacto por nombre");
-            System.out.println("5. 🗑️ Eliminar contacto");
-            System.out.println("6. ✏️ Modificar teléfono");
-            System.out.println("7. 📊 Ver estado de la agenda");
-            System.out.println("8. 🚪 Salir");
+            System.out.println("\n--- AGENDA DE CONTACTOS ---");
+            System.out.println("1. Añadir contacto");
+            System.out.println("2. Verificar si existe contacto");
+            System.out.println("3. Listar contactos");
+            System.out.println("4. Buscar contacto por nombre");
+            System.out.println("5.  Eliminar contacto");
+            System.out.println("6.  Modificar teléfono");
+            System.out.println("7. Ver estado de la agenda");
+            System.out.println("8. Salir");
             System.out.print("Selecciona una opción: ");
 
             if (scanner.hasNextInt()) {

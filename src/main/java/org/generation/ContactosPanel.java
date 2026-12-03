@@ -18,7 +18,7 @@ import java.util.Arrays;
 import java.util.Comparator;
 import java.util.regex.Pattern;
 
-public class ContactosPanel extends JPanel {
+public class 9ContactosPanel extends JPanel {
     private static final String[] COLUMNAS = {
             "Nombre", "Apellido paterno", "Apellido materno", "Teléfono",
             "Correo", "Dirección", "Año de nacimiento", "Teléfono de emergencia"
